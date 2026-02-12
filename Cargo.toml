@@ -1,0 +1,9 @@
+[package]
+name = "my_vfs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+zerocopy = { version = "0.7", features = ["derive"] }
+anyhow = "1.0"
+colored = "2"
